@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Video Download - Universal Video Downloader</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .feature-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .feature-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .platform-logo { transition: all 0.3s ease; }
+        .platform-logo:hover { transform: scale(1.1); }
+        .animate-bounce-slow { animation: bounce 2s infinite; }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-up { animation: fadeInUp 0.6s ease-out; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-download text-2xl text-indigo-600 mr-3"></i>
+                    <span class="text-xl font-bold text-gray-800">Fast Video Download</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#recursos" class="text-gray-600 hover:text-indigo-600 transition">Recursos</a>
+                    <a href="#plataformas" class="text-gray-600 hover:text-indigo-600 transition">Plataformas</a>
+                    <a href="#como-funciona" class="text-gray-600 hover:text-indigo-600 transition">Como Funciona</a>
+                    <a href="#download" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Download</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in-up">
+                    <h1 class="text-5xl font-bold leading-tight mb-6">
+                        Universal Video Downloader
+                        <span class="text-yellow-300">1000+ Sites</span>
+                    </h1>
+                    <p class="text-xl mb-8 text-gray-100">
+                        Baixe vídeos e áudios de YouTube, Instagram, TikTok, sites adultos e mais de 1000 plataformas com interface gráfica avançada e recuperação inteligente de erros.
+                    </p>
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">🚀 Downloads Paralelos</span>
+                        <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">🧠 IA para Erros</span>
+                        <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">⚡ Aria2c Aceleration</span>
+                    </div>
+                    <a href="#download" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-300 transition animate-bounce-slow inline-flex items-center">
+                        <i class="fas fa-download mr-2"></i>
+                        Download Gratuito
+                    </a>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-10 rounded-2xl p-8 backdrop-blur-sm">
+                        <i class="fas fa-video text-8xl text-yellow-300 mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-4">Interface Gráfica Avançada</h3>
+                        <p class="text-gray-200">Python GUI com Tkinter - Multiplas URLs, formatos e qualidades</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos Principais -->
+    <section id="recursos" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Recursos Poderosos</h2>
+                <p class="text-xl text-gray-600">Tecnologia de ponta para downloads sem complicações</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="feature-card bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl">
+                    <div class="bg-blue-500 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-brain text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Recuperação Inteligente</h3>
+                    <p class="text-gray-600">Sistema AI que detecta erros automaticamente e aplica correções específicas por plataforma</p>
+                </div>
+
+                <div class="feature-card bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-xl">
+                    <div class="bg-green-500 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-sync-alt text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Dependências Automáticas</h3>
+                    <p class="text-gray-600">Instala e atualiza automaticamente yt-dlp, youtube-dl, pytube, streamlink e mais</p>
+                </div>
+
+                <div class="feature-card bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-xl">
+                    <div class="bg-purple-500 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-rocket text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Downloads Paralelos</h3>
+                    <p class="text-gray-600">Acelere seus downloads com suporte a aria2c e downloads simultâneos</p>
+                </div>
+
+                <div class="feature-card bg-gradient-to-br from-red-50 to-red-100 p-8 rounded-xl">
+                    <div class="bg-red-500 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-cogs text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Múltiplos Downloaders</h3>
+                    <p class="text-gray-600">Fallback inteligente entre yt-dlp, youtube-dl, pytube, streamlink, you-get e instaloader</p>
+                </div>
+
+                <div class="feature-card bg-gradient-to-br from-yellow-50 to-yellow-100 p-8 rounded-xl">
+                    <div class="bg-yellow-500 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-file-video text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Formatos Avançados</h3>
+                    <p class="text-gray-600">Suporte a 20+ formatos de vídeo e áudio com qualidade personalizada</p>
+                </div>
+
+                <div class="feature-card bg-gradient-to-br from-indigo-50 to-indigo-100 p-8 rounded-xl">
+                    <div class="bg-indigo-500 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Controle de Conteúdo</h3>
+                    <p class="text-gray-600">Filtros inteligentes para conteúdo adulto com confirmação de segurança</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plataformas Suportadas -->
+    <section id="plataformas" class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">1000+ Plataformas Suportadas</h2>
+                <p class="text-xl text-gray-600">Baixe de qualquer lugar da internet</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 mb-12">
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fab fa-youtube text-4xl text-red-600 mb-3"></i>
+                    <p class="font-semibold text-gray-800">YouTube</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fab fa-instagram text-4xl text-pink-600 mb-3"></i>
+                    <p class="font-semibold text-gray-800">Instagram</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fab fa-tiktok text-4xl text-gray-800 mb-3"></i>
+                    <p class="font-semibold text-gray-800">TikTok</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fab fa-twitter text-4xl text-blue-500 mb-3"></i>
+                    <p class="font-semibold text-gray-800">Twitter/X</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fab fa-facebook text-4xl text-blue-700 mb-3"></i>
+                    <p class="font-semibold text-gray-800">Facebook</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fab fa-twitch text-4xl text-purple-600 mb-3"></i>
+                    <p class="font-semibold text-gray-800">Twitch</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fab fa-vimeo text-4xl text-blue-600 mb-3"></i>
+                    <p class="font-semibold text-gray-800">Vimeo</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fas fa-video text-4xl text-orange-600 mb-3"></i>
+                    <p class="font-semibold text-gray-800">Dailymotion</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fas fa-film text-4xl text-pink-600 mb-3"></i>
+                    <p class="font-semibold text-gray-800">Bilibili</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fas fa-heart text-4xl text-red-500 mb-3"></i>
+                    <p class="font-semibold text-gray-800">Sites Adultos</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fas fa-globe text-4xl text-gray-600 mb-3"></i>
+                    <p class="font-semibold text-gray-800">990+ Outros</p>
+                </div>
+                <div class="platform-logo bg-white p-6 rounded-xl shadow-md text-center">
+                    <i class="fas fa-plus text-4xl text-gray-400 mb-3"></i>
+                    <p class="font-semibold text-gray-800">E mais...</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Categorias Específicas</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="bg-red-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-play text-red-600 text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">Vídeo Streaming</h4>
+                        <p class="text-sm text-gray-600">YouTube, Vimeo, Dailymotion, etc.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-blue-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-users text-blue-600 text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">Redes Sociais</h4>
+                        <p class="text-sm text-gray-600">Instagram, TikTok, Twitter, Facebook</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-purple-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-gamepad text-purple-600 text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">Gaming/Streams</h4>
+                        <p class="text-sm text-gray-600">Twitch, YouTube Gaming</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-pink-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-lock text-pink-600 text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">Conteúdo Adulto</h4>
+                        <p class="text-sm text-gray-600">Pornhub, XVideos, XHamster, etc.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section id="como-funciona" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Como Funciona</h2>
+                <p class="text-xl text-gray-600">Processo simples em 3 passos</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-indigo-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-indigo-600">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Cole a URL</h3>
+                    <p class="text-gray-600">Cole o link do vídeo ou áudio que deseja baixar de qualquer plataforma suportada</p>
+                    <div class="mt-6">
+                        <i class="fas fa-link text-4xl text-indigo-600"></i>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-green-600">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Escolha Formato</h3>
+                    <p class="text-gray-600">Selecione vídeo, áudio ou playlist. Defina qualidade e formato desejado</p>
+                    <div class="mt-6">
+                        <i class="fas fa-cog text-4xl text-green-600"></i>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-yellow-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-yellow-600">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Download Automático</h3>
+                    <p class="text-gray-600">O programa detecta a plataforma e usa o melhor método para baixar seu conteúdo</p>
+                    <div class="mt-6">
+                        <i class="fas fa-download text-4xl text-yellow-600"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Especificações Técnicas -->
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Especificações Técnicas</h2>
+                <p class="text-xl text-gray-600">Tecnologia de ponta por trás do programa</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                        <i class="fas fa-code text-indigo-600 mr-3"></i>
+                        Bibliotecas Integradas
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4 text-sm">
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>yt-dlp</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>youtube-dl</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>pytube</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>streamlink</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>you-get</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>instaloader</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>requests</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>beautifulsoup4</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>selenium</div>
+                        <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>cloudscraper</div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                        <i class="fas fa-tools text-blue-600 mr-3"></i>
+                        Ferramentas Externas
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="flex items-center"><i class="fas fa-video text-red-500 mr-2"></i>FFmpeg</span>
+                            <span class="text-sm text-gray-500">Processamento de vídeo</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="flex items-center"><i class="fas fa-download text-blue-500 mr-2"></i>aria2c</span>
+                            <span class="text-sm text-gray-500">Downloads acelerados</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="flex items-center"><i class="fas fa-globe text-green-500 mr-2"></i>wget</span>
+                            <span class="text-sm text-gray-500">Download web</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="flex items-center"><i class="fas fa-terminal text-gray-500 mr-2"></i>curl</span>
+                            <span class="text-sm text-gray-500">Transferência de dados</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-white rounded-2xl p-8 shadow-lg">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Formatos Suportados</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-700 mb-4 flex items-center">
+                            <i class="fas fa-film text-blue-600 mr-2"></i>Formatos de Vídeo
+                        </h4>
+                        <div class="grid grid-cols-3 gap-2 text-sm">
+                            <span class="bg-gray-100 px-3 py-1 rounded">MP4</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">MKV</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">WEBM</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">MOV</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">AVI</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">FLV</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">WMV</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">3GP</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">+15 mais</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-700 mb-4 flex items-center">
+                            <i class="fas fa-music text-green-600 mr-2"></i>Formatos de Áudio
+                        </h4>
+                        <div class="grid grid-cols-3 gap-2 text-sm">
+                            <span class="bg-gray-100 px-3 py-1 rounded">MP3</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">M4A</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">AAC</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">FLAC</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">WAV</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">OGG</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">WMA</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">OPUS</span>
+                            <span class="bg-gray-100 px-3 py-1 rounded">+15 mais</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="py-16 gradient-bg text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6">Baixe Agora Gratuitamente</h2>
+            <p class="text-xl mb-8 text-gray-100">
+                Programa executável standalone - Não precisa instalar Python ou dependências
+            </p>
+            
+            <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-8 mb-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="text-center">
+                        <i class="fas fa-shield-alt text-3xl text-yellow-300 mb-3"></i>
+                        <h3 class="font-bold mb-2">100% Seguro</h3>
+                        <p class="text-sm text-gray-200">Sem vírus ou malware</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-gift text-3xl text-yellow-300 mb-3"></i>
+                        <h3 class="font-bold mb-2">Completamente Grátis</h3>
+                        <p class="text-sm text-gray-200">Open source no GitHub</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-sync-alt text-3xl text-yellow-300 mb-3"></i>
+                        <h3 class="font-bold mb-2">Sempre Atualizado</h3>
+                        <p class="text-sm text-gray-200">Suporte contínuo</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <a href="#" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-300 transition inline-flex items-center justify-center w-full md:w-auto">
+                        <i class="fas fa-download mr-3"></i>
+                        Download Fast Video Download.exe
+                        <span class="ml-2 text-sm">(~50MB)</span>
+                    </a>
+                    <p class="text-sm text-gray-200">
+                        <i class="fab fa-windows mr-1"></i>
+                        Compatível com Windows 10/11 | 
+                        <i class="fab fa-github ml-2 mr-1"></i>
+                        <a href="#" class="underline hover:text-yellow-300">Ver código fonte no GitHub</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <h3 class="text-xl font-bold mb-4">Requisitos do Sistema</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                    <div class="bg-white bg-opacity-10 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2">Mínimo</h4>
+                        <ul class="text-left space-y-1">
+                            <li>• Windows 10 (64-bit)</li>
+                            <li>• 4GB RAM</li>
+                            <li>• 500MB espaço livre</li>
+                            <li>• Conexão com internet</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2">Recomendado</h4>
+                        <ul class="text-left space-y-1">
+                            <li>• Windows 11 (64-bit)</li>
+                            <li>• 8GB+ RAM</li>
+                            <li>• SSD com 2GB+ livre</li>
+                            <li>• Internet banda larga</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-download text-2xl text-indigo-400 mr-3"></i>
+                        <span class="text-xl font-bold">Fast Video Download</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Downloader universal para mais de 1000 plataformas de vídeo com tecnologia avançada.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Recursos</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#recursos" class="hover:text-white transition">Todos os Recursos</a></li>
+                        <li><a href="#plataformas" class="hover:text-white transition">Plataformas</a></li>
+                        <li><a href="#como-funciona" class="hover:text-white transition">Como Usar</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Suporte</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Documentação</a></li>
+                        <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition">Reportar Bug</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Conecte-se</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-github text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-discord text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Fast Video Download. Todos os direitos reservados. Open Source Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation to cards on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .platform-logo').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
